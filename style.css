@@ -1,0 +1,294 @@
+*{
+    padding:0;
+    margin:0;
+}
+body{
+    margin:20px;
+    background-color:whitesmoke;
+
+
+   }
+h1{
+    color:navy;
+    font-weight: bold;
+}
+.collapse navbar-collapse{
+    right:0;
+}
+span{
+    color:orangered;
+    font-style:italic;
+    font-weight:bold;
+}
+.card-text{
+    color:navy;
+    font-size:15px;
+
+}
+.card-img-top{
+    height: 120px;
+    object-fit: contain;
+    padding: 10px;
+    margin: auto;
+}
+.card-body{
+    text-align: center;
+}
+.card{
+    border: none;
+    text-align: center;
+    padding: 15px;
+    transition: 0.3s;
+    border-radius:50px;
+}
+
+.card:hover{
+    transform: translateY(-5px);
+}
+
+   
+#destination{
+     margin-top:50px;
+  
+}
+.card-body2{
+    color:navy;
+    font-size:15px;
+  text-align: center;
+
+}
+.footer {
+    background: #fff;
+    padding-top: 80px;
+    padding-bottom: 40px;
+}
+
+.logo {
+    font-size: 40px;
+    font-weight: 700;
+    color: #181e4b;
+}
+
+.footer p,
+.footer a,
+.footer li {
+    color: #5e6282;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+.footer h5 {
+    color: #181e4b;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.footer ul {
+    padding-left: 0;
+}
+
+.social-icons a {
+    width: 45px;
+    height: 45px;
+    background: #fff;
+    border-radius: 50%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    color: #181e4b;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    transform: translateY(-3px);
+}
+
+.app-buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.store-btn {
+    background: #000;
+    color: #fff !important;
+    padding: 8px 16px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.copyright {
+    color: #5e6282;
+    font-size: 14px;
+}
+
+/* ==========================
+   SIGNUP & LOGIN MODALS
+========================== */
+
+.modal-content{
+    border-radius:20px;
+    padding:10px;
+}
+
+.modal-header{
+    border-bottom:none;
+}
+
+.modal-title{
+    color:navy;
+    font-weight:bold;
+}
+
+.modal-body{
+    padding:20px;
+}
+
+/* ==========================
+   FORM LABELS
+========================== */
+
+.form-label{
+    font-weight:600;
+    color:#181e4b;
+}
+
+/* ==========================
+   INPUT FIELDS
+========================== */
+
+.form-control{
+    border-radius:10px;
+    padding:12px;
+    transition:0.3s;
+}
+
+.form-control:focus{
+    border-color:orangered;
+    box-shadow:0 0 10px rgba(255,102,0,.2);
+}
+
+/* ==========================
+   VALIDATION
+========================== */
+
+.error{
+    color:red;
+    font-size:14px;
+    display:block;
+    margin-top:5px;
+}
+
+.success{
+    border:2px solid green !important;
+}
+
+.invalid{
+    border:2px solid red !important;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.btn-primary,
+.btn-success{
+
+    border-radius:10px;
+    padding:10px;
+    transition:.3s;
+}
+
+.btn-primary:hover{
+
+    transform:scale(1.05);
+}
+
+.btn-success:hover{
+
+    transform:scale(1.05);
+}
+
+/* ==========================
+   PASSWORD BUTTON
+========================== */
+
+.input-group button{
+
+    border-radius:0 10px 10px 0;
+}
+
+.input-group i{
+
+    cursor:pointer;
+}
+
+/* ==========================
+   LOGIN LINK
+========================== */
+
+.modal-body a{
+
+    text-decoration:none;
+    color:orangered;
+    font-weight:bold;
+}
+
+.modal-body a:hover{
+
+    text-decoration:underline;
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+.modal-dialog{
+
+margin:15px;
+}
+
+.modal-content{
+
+padding:15px;
+}
+
+.modal-title{
+
+font-size:22px;
+}
+
+.form-control{
+
+font-size:15px;
+}
+
+.btn{
+
+width:100%;
+}
+
+}
+
+@media(min-width:769px) and (max-width:1024px){
+
+.modal-dialog{
+
+max-width:600px;
+}
+
+}
+
+@media(min-width:1025px){
+
+.modal-dialog{
+
+max-width:700px;
+}
+
+}
